@@ -168,7 +168,7 @@
 
   /* ── account meters ── */
   .merge {
-    display: grid; grid-template-columns: 1.2fr 1.2fr 1fr; gap: 12px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
     margin-bottom: 16px;
   }
   @media (max-width: 640px) {
@@ -895,7 +895,7 @@
       <div class="block-head">
         <div class="block-num">01</div>
         <div class="block-title">账户概览</div>
-        <div class="block-sub">仓位 · 总资产 · 盈亏 · 次日预案</div>
+        <div class="block-sub">仓位 · 总资产 · 盈亏 · 阶段回撤 · 次日预案</div>
       </div>
       <div class="block-body">
         <div class="merge">
@@ -913,6 +913,11 @@
             <div class="lbl">当日盈亏</div>
             <div class="val pos">+5.3%</div>
             <div class="hint">约 +1.2w</div>
+          </div>
+          <div class="big-stat">
+            <div class="lbl">当前阶段回撤</div>
+            <div class="val">0%</div>
+            <div class="hint">峰值起累计 · 盈则 0%</div>
           </div>
         </div>
 
