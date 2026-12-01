@@ -553,21 +553,26 @@
   }
 
 
+  /* 结论区：两块同系边框卡（持仓情绪 / 处理）；与上方检查项用分隔线隔开 */
   .hold-sum {
     margin: 4px 14px 14px;
+    padding: 12px 0 0;
     display: flex;
     flex-direction: column;
     gap: 8px;
+    background: transparent;
+    border: none;
+    border-top: 1px solid var(--line);
   }
   .sum-card {
     border: 1px solid var(--line);
     background: #faf8f4;
-    padding: 12px;
+    padding: 10px 11px;
   }
   .sum-k {
     font-size: 13px;
     font-weight: 800;
-    color: var(--ink);
+    color: var(--mute);
     line-height: 1.35;
     margin-bottom: 8px;
   }
@@ -577,16 +582,16 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 4px;
   }
   .sum-lines li {
     display: grid;
     grid-template-columns: 1.4em 1fr;
     gap: 4px 6px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 400;
     color: var(--ink);
-    line-height: 1.65;
+    line-height: 1.45;
   }
   .sum-lines.solo li {
     grid-template-columns: 1fr;
@@ -597,19 +602,13 @@
     color: var(--mute);
     font-variant-numeric: tabular-nums;
   }
-  .sum-card.sum-act {
-    background: #f3f0ea;
-    border-color: var(--line);
-  }
-  .sum-card.sum-act .sum-k {
-    margin-bottom: 8px;
-  }
   .sum-card.sum-act .sum-line {
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 400;
     color: var(--ink);
-    line-height: 1.65;
+    line-height: 1.45;
   }
+
 
   .foot {
     text-align: center; font-size: 11px; color: var(--mute);
