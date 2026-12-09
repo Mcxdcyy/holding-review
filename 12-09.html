@@ -308,7 +308,7 @@
 
 
 
-                /* ── 近30日账户盈亏折线 ── */
+                  /* ── 近30日账户盈亏折线 ── */
   .acct-pnl30-wrap {
     margin-top: 4px;
     margin-bottom: 4px;
@@ -324,70 +324,12 @@
   }
   .acct-pnl30-meta {
     font-family: var(--num); font-size: 11px; font-weight: 600;
-    color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap;
+    color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap;
   }
-  .acct-pnl30-meta.pos { color: var(--rust); }
-  .acct-pnl30-meta.neg { color: var(--green); }
   .acct-pnl30-svg {
     display: block; width: 100%; height: 148px;
     overflow: visible;
   }
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
-  @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
-    .acct-pnl30-title { font-size: 14px; }
-    .acct-pnl30-meta { font-size: 12px; }
-    .acct-pnl30-svg { height: 132px; }
-    .acct-pnl30-head { flex-wrap: wrap; gap: 4px 10px; }
-  }
-
   @media (max-width: 640px) {
     .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
     .acct-pnl30-title { font-size: 14px; }
@@ -1023,9 +965,9 @@
         <div class="acct-pnl30-wrap">
           <div class="acct-pnl30-head">
             <div class="acct-pnl30-title">近30个交易日账户盈亏</div>
-            <div class="acct-pnl30-meta neg">10/29–12/09 · 今日 −3.4%</div>
+            <div class="acct-pnl30-meta">10/29–12/09 · 30日盈亏 −3.4%</div>
           </div>
-          <svg class="acct-pnl30-svg" viewBox="0 0 640 148" width="100%" height="148" role="img" aria-label="近30个交易日账户盈亏" preserveAspectRatio="xMidYMid meet"><line x1="36.00" y1="73.07" x2="628.00" y2="73.07" stroke="#e4ddd2" stroke-width="1" /><text x="30.00" y="76.07" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">0%</text><text x="30.00" y="31.03" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">+7.9%</text><text x="30.00" y="108.97" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">−5.7%</text><polyline fill="none" stroke="#1f7a4c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="485.10,42.66 505.52,54.58 525.93,30.14 546.34,28.03 566.76,66.72 587.17,105.97 607.59,75.45 628.00,92.62" /><circle cx="485.10" cy="42.66" r="3.2" fill="#1f7a4c" /><circle cx="505.52" cy="54.58" r="3.2" fill="#1f7a4c" /><circle cx="525.93" cy="30.14" r="3.2" fill="#1f7a4c" /><circle cx="546.34" cy="28.03" r="3.2" fill="#1f7a4c" /><circle cx="566.76" cy="66.72" r="3.2" fill="#1f7a4c" /><circle cx="587.17" cy="105.97" r="3.2" fill="#1f7a4c" /><circle cx="607.59" cy="75.45" r="3.2" fill="#1f7a4c" /><circle cx="628.00" cy="92.62" r="3.2" fill="#1f7a4c" /><text x="36.00" y="140.00" text-anchor="start" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">10/29</text><text x="240.14" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/12</text><text x="444.28" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/26</text><text x="628.00" y="140.00" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">12/9</text></svg>
+          <svg class="acct-pnl30-svg" viewBox="0 0 640 148" width="100%" height="148" role="img" aria-label="近30个交易日账户盈亏" preserveAspectRatio="xMidYMid meet"><line x1="36.00" y1="73.07" x2="628.00" y2="73.07" stroke="#e4ddd2" stroke-width="1" /><text x="30.00" y="76.07" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">0%</text><text x="30.00" y="31.03" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">+7.9%</text><text x="30.00" y="108.97" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">−5.7%</text><polyline fill="none" stroke="#141414" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="485.10,42.66 505.52,54.58 525.93,30.14 546.34,28.03 566.76,66.72 587.17,105.97 607.59,75.45 628.00,92.62" /><circle cx="485.10" cy="42.66" r="3.2" fill="#141414" /><circle cx="505.52" cy="54.58" r="3.2" fill="#141414" /><circle cx="525.93" cy="30.14" r="3.2" fill="#141414" /><circle cx="546.34" cy="28.03" r="3.2" fill="#141414" /><circle cx="566.76" cy="66.72" r="3.2" fill="#141414" /><circle cx="587.17" cy="105.97" r="3.2" fill="#141414" /><circle cx="607.59" cy="75.45" r="3.2" fill="#141414" /><circle cx="628.00" cy="92.62" r="3.2" fill="#141414" /><text x="36.00" y="140.00" text-anchor="start" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">10/29</text><text x="240.14" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/12</text><text x="444.28" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/26</text><text x="628.00" y="140.00" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">12/9</text></svg>
         </div>
 </div>
     </section>
