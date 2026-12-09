@@ -167,12 +167,42 @@
   .block-body { padding: 16px; }
 
   /* ── account meters ── */
-  .merge {
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
-    margin-bottom: 16px;
+  .acct-board {
+    display: grid;
+    grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+    gap: 12px;
+    align-items: stretch;
+  }
+  .acct-mod {
+    border: 1px solid var(--line);
+    background: #fff;
+    padding: 14px 16px 12px;
+    min-width: 0;
+  }
+  .acct-mod-wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(148px, 200px) minmax(0, 1fr);
+    gap: 8px 18px;
+    align-items: center;
+    padding-bottom: 8px;
+  }
+  .acct-pair {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 12px 20px;
+    height: 100%;
+    align-items: center;
+  }
+  .big-stat.bare {
+    border: 0;
+    background: transparent;
+    padding: 0;
   }
   @media (max-width: 640px) {
-    .merge { grid-template-columns: 1fr; }
+    .acct-board { grid-template-columns: 1fr; }
+    .acct-mod-wide { grid-template-columns: 1fr; align-items: stretch; }
+    .acct-pair { grid-template-columns: 1fr 1fr; }
   }
   .big-stat {
     padding: 14px 14px 12px;
@@ -308,12 +338,12 @@
 
 
 
-                  /* ── 近30日账户盈亏折线 ── */
+                      /* ── 近30日账户盈亏折线 ── */
   .acct-pnl30-wrap {
-    margin-top: 4px;
-    margin-bottom: 4px;
-    padding-top: 14px;
-    border-top: 1px solid var(--line);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
   }
   .acct-pnl30-head {
     display: flex; align-items: baseline; justify-content: space-between;
@@ -324,14 +354,14 @@
   }
   .acct-pnl30-meta {
     font-family: var(--num); font-size: 11px; font-weight: 600;
-    color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap;
+    color: var(--slate); font-variant-numeric: tabular-nums; white-space: nowrap;
   }
   .acct-pnl30-svg {
     display: block; width: 100%; height: 148px;
     overflow: visible;
   }
   @media (max-width: 640px) {
-    .acct-pnl30-wrap { padding-top: 12px; margin-top: 2px; }
+    .acct-pnl30-wrap { padding: 0; margin: 0; }
     .acct-pnl30-title { font-size: 14px; }
     .acct-pnl30-meta { font-size: 12px; }
     .acct-pnl30-svg { height: 132px; }
@@ -768,7 +798,9 @@
     .block-sub { display: none; }
     .block-body { padding: 14px; }
 
-    .merge { gap: 10px; margin-bottom: 14px; }
+    .acct-board { gap: 10px; }
+    .acct-mod { padding: 14px; }
+    .acct-pair { gap: 10px 14px; }
     .big-stat { padding: 14px; }
     .big-stat .lbl {
       font-size: 12px;
@@ -942,32 +974,40 @@
         <div class="block-sub">仓位 · 总资产 · 盈亏 · 阶段回撤 · 近30日盈亏 · 次日预案</div>
       </div>
       <div class="block-body">
-        <div class="merge">
+        <div class="acct-board">
           <div class="big-stat hero-stat">
             <div class="lbl">总仓位占比</div>
             <div class="val">85.2%</div>
             <div class="meter"><span style="width:85.2%"></span><i class="meter-mark" aria-hidden="true"></i></div>
           </div>
-          <div class="big-stat">
-            <div class="lbl">总资产</div>
-            <div class="val">218,861</div>
+          <div class="acct-mod">
+            <div class="acct-pair">
+              <div class="big-stat bare">
+                <div class="lbl">总资产</div>
+                <div class="val">218,861</div>
+              </div>
+              <div class="big-stat bare">
+                <div class="lbl">当日盈亏</div>
+                <div class="val neg">−3.0%</div>
+                <div class="hint">约 −0.7w</div>
+              </div>
+            </div>
           </div>
-          <div class="big-stat">
-            <div class="lbl">当日盈亏</div>
-            <div class="val neg">−3.0%</div>
-            <div class="hint">约 −0.7w</div>
-          </div>
-          <div class="big-stat">
-            <div class="lbl">当前阶段回撤</div>
-            <div class="val neg">−10.4%</div>
-          </div>
+          <div class="acct-mod acct-mod-wide">
+            <div class="acct-dd">
+            <div class="big-stat bare">
+              <div class="lbl">当前阶段回撤</div>
+              <div class="val neg">−10.4%</div>
+            </div>
 </div>
         <div class="acct-pnl30-wrap">
           <div class="acct-pnl30-head">
-            <div class="acct-pnl30-title">近30个交易日账户盈亏</div>
+            <div class="acct-pnl30-title">近30日账户盈亏</div>
             <div class="acct-pnl30-meta">10/29–12/09 · 30日盈亏 −3.4%</div>
           </div>
-          <svg class="acct-pnl30-svg" viewBox="0 0 640 148" width="100%" height="148" role="img" aria-label="近30个交易日账户盈亏" preserveAspectRatio="xMidYMid meet"><line x1="36.00" y1="73.07" x2="628.00" y2="73.07" stroke="#e4ddd2" stroke-width="1" /><text x="30.00" y="76.07" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">0%</text><text x="30.00" y="31.03" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">+7.9%</text><text x="30.00" y="108.97" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">−5.7%</text><polyline fill="none" stroke="#141414" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="485.10,42.66 505.52,54.58 525.93,30.14 546.34,28.03 566.76,66.72 587.17,105.97 607.59,75.45 628.00,92.62" /><circle cx="485.10" cy="42.66" r="3.2" fill="#141414" /><circle cx="505.52" cy="54.58" r="3.2" fill="#141414" /><circle cx="525.93" cy="30.14" r="3.2" fill="#141414" /><circle cx="546.34" cy="28.03" r="3.2" fill="#141414" /><circle cx="566.76" cy="66.72" r="3.2" fill="#141414" /><circle cx="587.17" cy="105.97" r="3.2" fill="#141414" /><circle cx="607.59" cy="75.45" r="3.2" fill="#141414" /><circle cx="628.00" cy="92.62" r="3.2" fill="#141414" /><text x="36.00" y="140.00" text-anchor="start" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">10/29</text><text x="240.14" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/12</text><text x="444.28" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/26</text><text x="628.00" y="140.00" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">12/9</text></svg>
+          <svg class="acct-pnl30-svg" viewBox="0 0 640 148" width="100%" height="148" role="img" aria-label="近30日账户盈亏" preserveAspectRatio="xMidYMid meet"><line x1="36.00" y1="73.07" x2="628.00" y2="73.07" stroke="#e4ddd2" stroke-width="1" /><text x="30.00" y="76.07" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">0%</text><text x="30.00" y="31.03" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">+7.9%</text><text x="30.00" y="108.97" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">−5.7%</text><polyline fill="none" stroke="#2a3340" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="485.10,42.66 505.52,54.58 525.93,30.14 546.34,28.03 566.76,66.72 587.17,105.97 607.59,75.45 628.00,92.62" /><circle cx="485.10" cy="42.66" r="3.2" fill="#2a3340" /><circle cx="505.52" cy="54.58" r="3.2" fill="#2a3340" /><circle cx="525.93" cy="30.14" r="3.2" fill="#2a3340" /><circle cx="546.34" cy="28.03" r="3.2" fill="#2a3340" /><circle cx="566.76" cy="66.72" r="3.2" fill="#2a3340" /><circle cx="587.17" cy="105.97" r="3.2" fill="#2a3340" /><circle cx="607.59" cy="75.45" r="3.2" fill="#2a3340" /><circle cx="628.00" cy="92.62" r="3.2" fill="#2a3340" /><text x="36.00" y="140.00" text-anchor="start" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">10/29</text><text x="240.14" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/12</text><text x="444.28" y="140.00" text-anchor="middle" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">11/26</text><text x="628.00" y="140.00" text-anchor="end" font-size="10" fill="#9a948a" font-family="IBM Plex Sans, Noto Sans SC, sans-serif">12/9</text></svg>
+        </div>
+</div>
         </div>
 </div>
     </section>
