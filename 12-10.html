@@ -749,7 +749,10 @@
     .mast {
       padding: calc(16px + env(safe-area-inset-top, 0px)) 18px 18px;
     }
-    .mast::after { display: none; }
+    .mast::after {
+      width: 96px; height: 96px; right: -30px; bottom: -40px;
+      opacity: .75;
+    }
     .back-list {
       margin-bottom: 12px;
       min-height: 40px;
